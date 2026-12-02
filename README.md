@@ -11,7 +11,8 @@ Content-Factory/
 ├── 04-analytics/              what our own numbers proved
 ├── 05-case-studies/           reels that travelled and reels that flopped
 ├── 06-sound-kit/              sound effects and music picks
-└── 07-video-editing-skills/   cutting, b-roll, captions, audio mix, export
+├── 07-video-editing-skills/   cutting, b-roll, captions, audio mix, export
+└── entire-content-team-skill/ the 10 tools that run a content team from Claude Code
 ```
 
 Each folder has a README with a table of its files.
